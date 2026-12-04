@@ -15,6 +15,6 @@
     "text-encoding": "^0.7.0",
     "react-native-argon2": "4.0.0",
     "react-native-nitro-modules": "0.37.0",
-    "react-native-sensitive-info": "6.1.6"
+    "react-native-sensitive-info": "6.1.5"
   }
 }
