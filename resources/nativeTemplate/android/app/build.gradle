@@ -140,6 +140,8 @@ dependencies {
     devImplementation "me.dm7.barcodescanner:zxing:1.9.8"
 
     androidTestImplementation "junit:junit:4.12"
+
+    implementation "androidx.biometric:biometric:1.1.0"
 }
 
 configurations.all {

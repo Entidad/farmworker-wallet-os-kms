@@ -104,8 +104,8 @@ on an emulator or device.
 
 | Dependency | Version | Role |
 | --- | --- | --- |
-| `react-native-sensitive-info` | `6.1.4` | Keychain / Keystore secure storage (Nitro module) |
-| `react-native-nitro-modules` | `0.36.1` | Runtime required by sensitive-info 6.1.x |
+| `react-native-sensitive-info` | `6.1.6` | Keychain / Keystore secure storage (Nitro module) |
+| `react-native-nitro-modules` | `0.37.0` | Runtime required by sensitive-info 6.1.x, constrained by Mendix NanoflowCommons |
 | `react-native-argon2` | `4.0.0` | Argon2 seed → key derivation |
 | `json-query` | `^2.2.2` | Query language for `jsa_kcorm_query` |
 
