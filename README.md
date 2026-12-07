@@ -65,7 +65,7 @@ actions fall back to `localStorage`.
    cd javascriptsource/keymanagement
    yarn install
    ```
-3. Open `KeyManagement.mpr` in **Studio Pro 11.12.6**.
+3. Open `KeyManagement.mpr` in **Studio Pro 11.12.9**.
 4. Click **Run → Run Locally**, then **View** to open the app in your browser.
 5. Log in with a demo user, e.g. `demo_user`
 
